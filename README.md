@@ -1,46 +1,69 @@
-# <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> Hello there! I'm Abod Jamal
+<div align="center">
 
-> **"Hacking is not a crime, it's an art"**
+# Abd Alrahman Shohada
 
----
+**Python & automation developer · Telegram bot engineer · open-source maintainer**
 
-### 👨‍💻 About Me
-- 🎓 **Computer Science Graduate** & Software Developer based in **Gaza, Palestine**.
-- 🚀 Passionate about backend engineering, Telegram bot automation, mobile app UI/UX (Flutter), and full-stack development.
-- 💡 Always eager to learn, build clean architectures, and solve complex real-world problems.
-- 🌐 Open for remote work and exciting global collaborations.
+Computer Science graduate based in Gaza, Palestine. I build tools that people actually run in production: news pipelines, community bots, OSINT utilities and small, focused libraries.
 
----
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![Telegram](https://img.shields.io/badge/Telegram_Bots-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://core.telegram.org/bots)
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)](https://flutter.dev/)
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://openjdk.org/)
+[![Vue](https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vue.js&logoColor=white)](https://vuejs.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 
-### 🛠️ Tech Stack & Skills
-- **Languages:** Python, Dart, JavaScript, SQL, C++
-- **Frameworks & Libraries:** Flutter, FastAPI, Flask, SQLAlchemy, python-telegram-bot
-- **Tools & Databases:** Git, GitHub, SQLite, PostgreSQL, Docker, Linux (VPS)
-- **Specialties:** API Integration, Web Scraping, Telegram Automation, Mobile UI Design
+</div>
 
 ---
 
-### 📊 GitHub Stats
+## About me
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abodjmal2004&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Abod's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abodjmal2004&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-</p>
+I'm a developer focused on **Python automation** and **messaging-platform engineering**. Most of my work lives where reliability matters: bots that run 24/7, handle flood limits, recover from network failures and never publish the same news item twice.
 
----
+My stack is Python (asyncio, FastAPI, SQLAlchemy, python-telegram-bot), Flutter for mobile UI, and SQLite/PostgreSQL for storage. I also work with JavaScript and the Vue ecosystem.
 
-### 🌐 Connect With Me
+I care about code that other people can pick up, so every project here ships with a license, tests, CI and documentation — not just a script.
+
+## Featured projects
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| **[News-bot](https://github.com/abodjmal2004/News-bot)** | Automated breaking-news pipeline that polls live feeds and broadcasts to many Telegram channels, with duplicate detection, retries and an admin control panel. | Python · asyncio · SQLite |
+| **[moodle-telegram-bot](https://github.com/abodjmal2004/moodle-telegram-bot)** | Telegram interface for Moodle: deadlines, grades and notifications, with an admin panel and per-user preferences. | Python · modular architecture |
+| **[gaza-market-bot](https://github.com/abodjmal2004/gaza-market-bot)** | Community marketplace bot that lets people post, browse and manage listings entirely inside Telegram. | Python · SQLite |
+| **[NOX-WiFi-Auditor](https://github.com/abodjmal2004/NOX-WiFi-Auditor)** | Wireless network auditing toolkit for lab and authorized testing environments. | Python |
+| **[ImageClassifier](https://github.com/abodjmal2004/ImageClassifier)** | Classical computer-vision pipeline (SVM) for image classification, with training, evaluation and tests. | Python · scikit-learn |
+| **[food-runs-flutter-ui](https://github.com/abodjmal2004/food-runs-flutter-ui)** | Clean-architecture food delivery UI: onboarding, auth, chat, orders and profile screens. | Flutter · Dart |
+
+## What I'm working on
+
+- Turning my Telegram bots into **installable, documented packages** so anyone can `pip install` and extend them.
+- Contributing to the **Vue / Nuxt open-source ecosystem** — small, useful fixes in components, docs and tests.
+- Writing about bot architecture and resilience patterns.
+
+## GitHub stats
+
+<div align="center">
+
+![Stats](https://github-readme-stats.vercel.app/api?username=abodjmal2004&show_icons=true&hide_title=true&hide_border=true&theme=radical&count_private=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abodjmal2004&layout=compact&hide_border=true&theme=radical)
+
+</div>
+
+## Contributing
+
+Issues and pull requests are welcome on any repository. If you want to help but don't know where to start, look for the `good first issue` label — I keep a few genuinely approachable tasks open in each project.
+
+## Connect with me
 
 [![Telegram](https://img.shields.io/badge/Telegram-Contact-blue?logo=telegram)](https://t.me/xw_25aa)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abd%20Alrahman%20Shohada-blue?logo=linkedin)](https://www.linkedin.com/in/abod-jamal-dev/)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?logo=instagram&logoColor=white)](https://instagram.com/xw_.0)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abod%20Jamal-blue?logo=linkedin)](https://www.linkedin.com/in/abod-jamal-dev/)
 [![GitHub](https://img.shields.io/badge/GitHub-abodjmal2004-black?logo=github)](https://github.com/abodjmal2004)
 
----
+<div align="center">
 
-<p align="center">
-  <img src="https://rahuldkjain.github.io/gh-profile-readme-generator/src/images/icons/Social/github.svg" height="30" alt="GitHub" />
-  <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" height="30" alt="Python" />
-  <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/flutter/flutter.png" height="30" alt="Flutter" />
-  <img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" height="30" alt="Git" />
-</p>
+*Building small tools that solve real problems.*
+
+</div>
