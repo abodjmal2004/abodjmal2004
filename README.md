@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.png" alt="Abd Alrahman Shohada" width="100%"></p>
+
 <div align="center">
 
 # Abd Alrahman Shohada
@@ -33,6 +35,9 @@ I care about code that other people can pick up, so every project here ships wit
 | **[moodle-telegram-bot](https://github.com/abodjmal2004/moodle-telegram-bot)** | Telegram interface for Moodle: deadlines, grades and notifications, with an admin panel and per-user preferences. | Python · modular architecture |
 | **[gaza-market-bot](https://github.com/abodjmal2004/gaza-market-bot)** | Community marketplace bot that lets people post, browse and manage listings entirely inside Telegram. | Python · SQLite |
 | **[NOX-WiFi-Auditor](https://github.com/abodjmal2004/NOX-WiFi-Auditor)** | Wireless network auditing toolkit for lab and authorized testing environments. | Python |
+| **[slopfree](https://github.com/abodjmal2004/slopfree)** | Scores prose for AI-sounding patterns (burstiness, stock phrases, hedging) and rewrites it deterministically, without touching code blocks. | Python · PyPI |
+| **[vibe-check](https://github.com/abodjmal2004/vibe-check)** | Linter for AI-generated code: phantom imports, empty catches, tests that can never fail. Twelve rules, zero config. | TypeScript · npm |
+| **[econ-calendar](https://github.com/abodjmal2004/econ-calendar)** | Economic calendar as typed UTC events, a CLI and a Telegram bot that warns before the release. | TypeScript · npm |
 | **[ImageClassifier](https://github.com/abodjmal2004/ImageClassifier)** | Classical computer-vision pipeline (SVM) for image classification, with training, evaluation and tests. | Python · scikit-learn |
 | **[food-runs-flutter-ui](https://github.com/abodjmal2004/food-runs-flutter-ui)** | Clean-architecture food delivery UI: onboarding, auth, chat, orders and profile screens. | Flutter · Dart |
 
@@ -40,7 +45,7 @@ I care about code that other people can pick up, so every project here ships wit
 
 - Turning my Telegram bots into **installable, documented packages** so anyone can `pip install` and extend them.
 - Contributing to the **Vue / Nuxt open-source ecosystem** — small, useful fixes in components, docs and tests.
-- Writing about bot architecture and resilience patterns.
+- Writing about bot architecture, resilience patterns and the measured side of AI-generated code.
 
 ## GitHub stats
 
